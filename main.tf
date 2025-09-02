@@ -11,6 +11,6 @@ provider "null" {}
 
 resource "null_resource" "run_flask" {
   provisioner "local-exec" {
-    command = "python app.py"
+    command = "pip install -r requirements.txt && python app.py"
   }
 }
